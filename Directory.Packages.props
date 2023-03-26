@@ -21,7 +21,7 @@
     <PackageVersion Include="SkiaSharp.HarfBuzz" Version="2.80.2" />
     <PackageVersion Include="Svg.Skia" Version="0.5.14" />
     <PackageVersion Include="Svg.Custom" Version="0.5.14" />
-    <PackageVersion Include="Svg.Model" Version="0.5.14" />
+    <PackageVersion Include="Svg.Model" Version="0.5.18" />
     <PackageVersion Include="System.Buffers" Version="4.5.1" />
     <PackageVersion Include="System.ComponentModel.Annotations" Version="5.0.0" />
     <PackageVersion Include="System.Drawing.Common" Version="5.0.2" />
